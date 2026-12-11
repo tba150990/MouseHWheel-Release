@@ -9,7 +9,7 @@ Công cụ Windows C++ Win32 gọn nhẹ (~295 KB, chạy trực tiếp không c
 ## English
 
 ### Download
-- Download the latest **`MouseHWheel-v1.0.2.exe`** from **[Releases (latest)](https://github.com/tba150990/MouseHWheel-Release/releases/tag/latest)**.
+- Download the latest **`MouseHWheel-v1.0.3.exe`** from **[Releases (latest)](https://github.com/tba150990/MouseHWheel-Release/releases/tag/latest)**.
 - Built-in auto-updater checks `tba150990/MouseHWheel-Release` and updates in place.
 
 ### Features
@@ -31,7 +31,7 @@ Công cụ Windows C++ Win32 gọn nhẹ (~295 KB, chạy trực tiếp không c
 ## Tiếng Việt
 
 ### Tải bản mới nhất
-- Tải **`MouseHWheel-v1.0.2.exe`** mới nhất tại **[Releases (latest)](https://github.com/tba150990/MouseHWheel-Release/releases/tag/latest)**.
+- Tải **`MouseHWheel-v1.0.3.exe`** mới nhất tại **[Releases (latest)](https://github.com/tba150990/MouseHWheel-Release/releases/tag/latest)**.
 - Tích hợp sẵn tính năng tự động kiểm tra và cập nhật phiên bản mới từ `tba150990/MouseHWheel-Release`.
 
 ### Tính năng nổi bật
