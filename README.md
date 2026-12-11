@@ -11,6 +11,7 @@ Công cụ Windows C++ Win32 gọn nhẹ (~295 KB, chạy trực tiếp không c
 ### Download
 - Download the latest **`MouseHWheel-v1.0.6.exe`** from **[Releases (latest)](https://github.com/tba150990/MouseHWheel-Release/releases/tag/latest)**.
 - Built-in auto-updater checks `tba150990/MouseHWheel-Release` and updates in place.
+- **First-run SmartScreen note**: If Windows Defender SmartScreen shows "Windows protected your PC", click **More info** -> **Run anyway** (or right-click the .exe -> **Properties** -> check **Unblock**).
 
 ### Features
 - **EN / VI Language Support** (defaults to **English** on first launch; switchable anytime).
@@ -34,6 +35,7 @@ Công cụ Windows C++ Win32 gọn nhẹ (~295 KB, chạy trực tiếp không c
 ### Tải bản mới nhất
 - Tải **`MouseHWheel-v1.0.6.exe`** mới nhất tại **[Releases (latest)](https://github.com/tba150990/MouseHWheel-Release/releases/tag/latest)**.
 - Tích hợp sẵn tính năng tự động kiểm tra và cập nhật phiên bản mới từ `tba150990/MouseHWheel-Release`.
+- **Lưu ý lần chạy đầu (SmartScreen)**: Nếu Windows hiện bảng xanh "Windows protected your PC", bấm **More info** -> **Run anyway** (hoặc chuột phải vào file .exe -> **Properties** -> tích **Unblock**).
 
 ### Tính năng nổi bật
 - **Hỗ trợ song ngữ EN / VI** (mặc định khởi động lần đầu là **English**, chuyển đổi trực tiếp trong Cài đặt).
